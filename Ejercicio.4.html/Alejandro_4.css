@@ -1,0 +1,106 @@
+/*Actividad 4 
+octubre 2025
+Alejandro Avila
+*/
+*{
+    margin: 0rem;
+    box-sizing: border-box;
+}
+/* Fondo general */
+body {
+    background-color: black;
+    color: aliceblue;
+    font-family: Arial, sans-serif;
+    margin: 1.25rem;
+}
+
+/* Títulos principales */
+h1 {
+    color: rgb(197, 106, 61);
+}
+
+h2{
+    color: rgb(206, 77, 77);
+    margin-bottom: 0.9375rem;
+}
+
+/* Títulos letras distintas */
+.titulo-central {
+    color: whitesmoke;
+    text-align: center;
+}
+
+/* Colores de los pasos */
+.morado {
+    color: blueviolet;
+}
+
+.gris {
+    color: slategray;
+}
+
+.blanco {
+    color: aliceblue;
+}
+
+.verde {
+    color: darkgreen;
+}
+
+/* Párrafos */
+p {
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* Créditos finales */
+.creditos {
+    color: cornsilk;
+    text-align: center;
+    margin-top: 2.5rem;
+    font-size: 0.9em;
+}
+
+.iglesia{
+    width: 60%;
+    display: block;
+    margin:auto;
+}
+
+.pasomorado{
+    width: 60%;
+    display: block;
+    margin:auto;
+}
+
+.pasonegro{
+    width: 60%;
+    display: block;
+    margin: auto;
+}
+
+.pasoblanco{
+    width: 60%;
+    display: block;
+    margin: auto;
+}
+
+.laborriquita{
+    width: 60%;
+    display: block;
+    margin: auto;
+}
+
+nav {
+  display: flex;
+  justify-content: center; 
+  gap: 2rem;
+  background: #222;
+  padding: 1rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}

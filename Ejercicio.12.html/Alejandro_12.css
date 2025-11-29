@@ -1,0 +1,108 @@
+/* Practica 12 - Alejandro Avila Garcia*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* FONDO Y FUENTE */
+body {
+    background: #0b0f1a;
+    color: #e0e8ff;
+    font-family: "Segoe UI", sans-serif;
+    padding: 1rem;
+}
+
+/* CURSORES */
+header { cursor: url("cursor.cur"), auto; }
+.intro { cursor: url("cursor\ \(1\).cur"), auto; }
+footer { cursor: url("cursor\ \(2\).cur"), auto; }
+/* TÍTULO CON SOMBRA */
+.titulo-sombra {
+    text-shadow: 0 0 10px #2277ff;
+}
+
+/* CABECERA */
+header {
+    text-align: center;
+    padding: 2rem;
+}
+
+/*cajas con sombra*/
+.intro {
+    max-width: 1000px;
+    margin: auto;
+    display: flex;
+    gap: 2rem;
+    padding: 1.5rem;
+}
+
+.caja-sombra {
+    background: #121827;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 0 20px #000;
+}
+
+/* BLOQUE DE DEGRADADOS */
+.degradados {
+    max-width: 1000px;
+    margin: 2rem auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    text-align: center;
+    font-weight: bold;
+}
+
+.linear1 {
+    padding: 2rem;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #0d47a1, #42a5f5);
+}
+
+.linear2 {
+    padding: 2rem;
+    border-radius: 10px;
+    background: linear-gradient(45deg, #1e3c72, #2a5298);
+}
+
+.radial1 {
+    padding: 2rem;
+    border-radius: 10px;
+    background: radial-gradient(circle, #42a5f5, #0d47a1);
+}
+
+.radial2 {
+    padding: 2rem;
+    border-radius: 10px;
+    background: radial-gradient(circle, #2a5298, #121827);
+}
+
+/* PARTE FINAL */
+.contenedor-final {
+    max-width: 1000px;
+    margin: 3rem auto;
+    background: linear-gradient(90deg, #0b0f1aaa, #121827dd);
+    display: flex;
+    gap: 1.5rem;
+    padding: 2rem;
+    border-radius: 10px;
+}
+
+.texto-final {
+    flex: 2;
+}
+
+.imagen-final img {
+    width: 170px;
+    filter: drop-shadow(0 0 10px #2277ff);
+}
+
+/*PIE */
+footer {
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+    border-top: 1px solid #223;
+}

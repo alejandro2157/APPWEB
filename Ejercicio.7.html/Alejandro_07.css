@@ -1,0 +1,83 @@
+/*Practica 7, listas ordenadas 
+Alejandro avila garcia*/
+
+* {
+    box-sizing: border-box;
+}
+
+h1 {
+    text-align: center;
+}
+
+section {
+    width: 70%;
+    margin: auto;
+    border: dashed;
+    padding: 0.9375rem;
+}
+
+.listaordenada {
+    background-color: aquamarine;
+}
+
+/*cada ol que ponemos es para entrar
+en la lista ordenada, es decir
+1 ol seria para las palabras enumerdas
+dos ol para las palabras con distinta tipografia
+3 ol para sub listas de las sublistas y asi sucesivamente*/
+ol ol {
+    list-style-type: georgian;
+}
+
+.listadesordenada {
+    background-color: rgb(213, 219, 138);
+}
+
+.listadefinicion {
+    background-color: rgb(218, 75, 103);
+}
+
+.listadesordenada ul li {
+    list-style: none;
+    padding-left: 2.8125rem;
+    background-size: 2rem 2rem;
+    background-repeat: no-repeat;
+    background-position: left center;
+    margin: 0.625rem 0;
+}
+
+.img-tarjeta {
+    background-image: url("../img/grafica.webp");
+}
+
+.img-pantalla {
+    background-image: url("../img/pantalla.jpg");
+}
+
+.img-m2 {
+    background-image: url("../img/discoduro.webp");
+}
+
+.img-usb {
+    background-image: url("../img/usb.jpg");
+}
+
+.img-hdmi {
+    background-image: url("../img/hdmi.jpeg");
+}
+
+.img-ethernet {
+    background-image: url("../img/ethernet.jpg");
+}
+
+.img-raton {
+    background-image: url("../img/raton.jpeg");
+}
+
+.img-teclado {
+    background-image: url("../img/teclado.jpg");
+}
+
+.img-altavoces {
+    background-image: url("../img/altavoz.webp");
+}

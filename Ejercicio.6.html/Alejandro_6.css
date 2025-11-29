@@ -1,0 +1,89 @@
+/*Menus Horizontales y Verticales
+Alejandro Avila Garcia
+22 de Octubre 2025*/
+
+*{
+    box-sizing:border-box
+    margin 0px;
+    padding: 0px;
+}
+
+h1{
+    text-align: center;
+}
+
+.menuFlex{
+    display: flex;
+    justify-content: space-around;
+    width: 80%;
+    margin: auto;
+}
+
+.menuFlex a{
+    text-decoration: none;
+    background-color: rgb(16, 178, 97);
+    color: black;
+    padding: 1.25rem;
+    flex-grow: 1;
+}
+
+.menuFlex a:hover{
+    background-color: rgb(181, 223, 186);
+}
+
+.menuGrid{
+    width: 80%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: auto;
+}
+
+.menuGrid a{
+    text-decoration: none;
+    background-color: rgb(208, 208, 160);
+    color: black;
+    padding: 1.25rem;
+}
+
+.menuGrid a:hover{
+    background-color: rgb(12, 184, 12);
+}
+
+.menuH {
+    background-color: orange;
+    padding: 1.875rem;
+    width: 80%;
+    margin: auto;
+}
+
+.menuH a {
+    color: rgb(255, 255, 255);
+    width: 25%;
+    text-align: center;
+    float: right;
+    text-decoration: none;
+}
+
+.menuH a:hover {
+    color: red;
+}
+
+.menuH a:hover {
+    background-color: rgb(175, 200, 32);
+    color: rgb(0, 0, 0);
+}
+
+.menuV a {
+    background-color: blueviolet;
+    color: antiquewhite;
+    text-decoration: none;
+    display: block;
+    padding: 1.875rem;
+    width: 80%;
+    margin: auto;
+}
+
+.menuV a:hover {
+    background-color: antiquewhite;
+    color: blueviolet;
+}

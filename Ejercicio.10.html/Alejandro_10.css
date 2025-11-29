@@ -1,0 +1,64 @@
+/* Alejandro avila garcia 
+Practica 10*/
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+html, body{
+    height: 100%;
+}
+
+html{
+    box-sizing: border-box;
+    font-size: 62.5%;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    background-color: #897757;
+    color: #332407;
+    font-size: 1.6rem;
+}
+
+header{
+    padding: 0.625rem; /* 10px */
+    background-color: #342710;
+    color: #B3A790;
+    text-align: center;
+}
+
+h1{
+    font-size: 4rem;
+}
+
+main{
+    flex: 1;
+    padding-top: 1.25rem; /* 20px */
+}
+
+video, audio, iframe{
+    width: 50%;
+    margin: 1.25rem auto; /* 20px */
+    display: block;
+}
+
+audio{
+    margin-top: 2.5rem; /* 40px */
+}
+
+/* GOOGLE MAPS */
+iframe{
+    border: 0;
+    height: 21.875rem; /* 350px */
+}
+
+footer{
+    background-color: #342710;
+    color: #B3A790;
+    text-align: center;
+    padding: 0.5rem; /* 8px */
+    font-size: 1.4rem;
+}

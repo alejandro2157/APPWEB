@@ -1,0 +1,61 @@
+/* 
+    Practica 17 
+    Alejandro avila Garcia
+*/
+
+*{
+    margin: 0.625rem;
+    box-sizing: border-box;
+    border-radius: 1.5625rem;
+}
+
+*::selection{
+    background: rgb(60, 0, 80);
+    color: white;
+}
+
+main{
+    padding: 0.625rem;
+    background-image: linear-gradient(to bottom, #0a0a0a, #1b1b1b, #2a2a2a);
+}
+
+h1{
+    text-align: center;
+    text-transform: uppercase;
+    color: #d6d6d6;
+}
+
+#titulo2{
+    color: #7f4caf;
+    text-transform: lowercase;
+}
+
+#titulo2::before,
+#titulo2::after{
+    content:"''";
+    border: 0.0625rem solid #4c4c4c;
+    border-radius: 0.625rem;
+    margin: 0.3125rem;
+}
+
+article{
+    margin-top: 3.125rem;
+    font-size: 1.5em;
+    text-align: justify;
+    column-count: 3;
+    column-gap: 2em; 
+    column-rule: 0.1875rem solid #4b0026;/
+}
+
+p{
+    color: #d6d6d6;
+}
+
+p::first-letter{
+    font-size: 3em;
+    color: #6a003a;
+}
+
+p::first-line{
+    color: #5b4f82;
+}

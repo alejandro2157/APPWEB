@@ -1,0 +1,78 @@
+/*Esta pagina es una pagina creada en clase para practicar
+Practica 9
+Alejandro avila garcia 5/11
+*/
+
+*{
+    margin: 0%;
+    padding: 0%;
+}
+html, body{
+    height: 100%;
+}
+html{
+    box-sizing: border-box;
+    font-size:62.590% ;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    background-color: #897757;
+    color: #332407;
+    font-size: 1.6rem ;
+}
+h1{
+    font-size: 5rem;
+}
+header{
+    padding: 0.125rem;
+    background-color: #342710;
+    color: #B3A790;
+    text-align: center;
+}
+footer{
+    background-color: #342710;
+    color: #B3A790;
+    text-align: center;
+    padding: 0.1875rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+main{
+    flex: 1;
+}
+article{
+    padding: 2rem;
+    background-color: #B3A790 ;
+    border-radius: 25px;
+}
+.margen{
+    display:flex;
+    gap: 1rem;
+    margin-top: 1.25rem;
+    justify-content: space-around ;
+    width: 100%;
+    margin: auto;
+    margin-top: 1.25rem;
+}
+section{
+    display:flex;
+    gap: 1rem;
+    margin-top: 1.25rem;
+    justify-content: space-around ;
+    width: 60%;
+    margin: auto;
+    margin-top: 1.25rem;
+}
+section *{
+    border-radius: 2.5rem;
+}
+section img{
+    width: 5%;
+    flex: 1 1 70%; /* 1 crece 1 encoge y 70% de tamaño*/
+}
+aside{
+    background-color: #5E4D2C;
+    color: #B3A790;
+    flex: 1 1 30%; /*crece 1 encoge 1 y 30% de tamaño*/
+    padding: 2rem;
+}
